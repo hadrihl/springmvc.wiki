@@ -8,4 +8,12 @@ When running your spring mvc, the context path is always `http://localhost:8080/
 
 # Retain single name for project
 
-It always occur that the issue happened with dispatcher servlet, when the project's name contains two verbs. Current single verb project name works fine. Still finding out what is the real issue that make dispatcher not working under that condition. 
+It always occur that the issue happened with dispatcher servlet, when the project's name contains special character (such as `-`, e.g: spring-mvc). Current single verb project name works fine. Still finding out what is the real issue that make dispatcher not working under that condition. 
+
+# Working with Data JPA, Mysql
+
+Add the following dependencies:
+
+```xml
+
+```
